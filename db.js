@@ -1,6 +1,6 @@
 const mongoose = require("mongoose");
 
-const MONGO_URI = (process.env.MONGO_URI || "mongodb://127.0.0.1:27017/ecommerce").trim();
+const MONGO_URI = (process.env.MONGO_URI || "mongodb+srv://tharuntharunyadav67_db_user:<db_password>@cluster0.xtealb0.mongodb.net/?appName=Cluster0").trim();
 
 const userSchema = new mongoose.Schema(
     {
